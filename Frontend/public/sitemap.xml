@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://example.com with your verified production domain before deployment -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://example.com/</loc>
+  </url>
+  <url>
+    <loc>https://example.com/about</loc>
+  </url>
+  <url>
+    <loc>https://example.com/services</loc>
+  </url>
+  <url>
+    <loc>https://example.com/industries</loc>
+  </url>
+  <url>
+    <loc>https://example.com/for-clients</loc>
+  </url>
+  <url>
+    <loc>https://example.com/careers</loc>
+  </url>
+  <url>
+    <loc>https://example.com/insights</loc>
+  </url>
+  <url>
+    <loc>https://example.com/contact</loc>
+  </url>
+</urlset>
